@@ -1,0 +1,21 @@
+id,first_name,last_name,email,company,phone,title,country
+1,James,Omondi,james.omondi@safaricom.co.ke,Safaricom Ltd,+254712345678,Sales Director,Kenya
+2,Amina,Waweru,amina.waweru@equity.co.ke,Equity Bank Kenya,+254733987654,Head of Partnerships,Kenya
+3,James,Omondi,james.omondi@safaricom.co.ke,Safaricom,+254712345678,Sales Director,Kenya
+4,Brian,Njoroge,b.njoroge@kcb.co.ke,KCB Group,+254722001122,Marketing Manager,Kenya
+5,Sophia,Mutua,sophia.mutua@jumia.com,Jumia Kenya,+254700445566,Growth Lead,Kenya
+6,David,Kimani,david.kimani@standardmedia.co.ke,Standard Media Group Ltd,+254711223344,Digital Director,Kenya
+7,Amina,Waweru,awaweru@equity.co.ke,Equity Bank,+254733987654,Head of Partnerships,Kenya
+8,Peter,Otieno,p.otieno@nation.co.ke,Nation Media Group,+254798001234,Brand Manager,Kenya
+9,Lucy,Mwangi,lucy.mwangi@mpesa.com,M-Pesa Africa,+254701556677,Business Dev,Kenya
+10,Brian,Njoroge,brian.njoroge@kcb.co.ke,KCB Group Ltd,+254722001122,Marketing Manager,Kenya
+11,Grace,Adhiambo,grace.adhiambo@twiga.com,Twiga Foods,+254789334455,Key Accounts,Kenya
+12,Sophia,Mutua,sophia.mutua@jumia.com,Jumia,0700445566,Growth Lead,Kenya
+13,Kevin,Oloo,kevin.oloo@sendy.co.ke,Sendy Limited,+254753112233,Ops Manager,Kenya
+14,Faith,Kariuki,faith.kariuki@coop.co.ke,Co-operative Bank,+254799667788,Retail Head,Kenya
+15,David,Kimani,d.kimani@standardmedia.co.ke,Standard Media Group,+254711223344,Digital Director,Kenya
+16,Mary,Wanjiku,mary.wanjiku@safaricom.co.ke,Safaricom Ltd,+254712889900,Product Manager,Kenya
+17,Kevin,Oloo,k.oloo@sendy.co.ke,Sendy,+254753112233,Operations Manager,Kenya
+18,Hellen,Aoko,hellen.aoko@bidco.co.ke,Bidco Africa,+254724990011,Trade Marketing,Kenya
+19,George,Mwenda,george.mwenda@kplc.co.ke,Kenya Power,+254705667788,ICT Manager,Kenya
+20,Lucy,Mwangi,lucy@mpesa.com,M-Pesa Africa Ltd,+254701556677,Business Development,Kenya

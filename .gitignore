@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Generated outputs from dedup.py
+clean_leads.csv
+clean.csv
+report.csv
+review.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
